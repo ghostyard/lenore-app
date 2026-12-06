@@ -27,17 +27,24 @@
         background-image:url(images/wife.jpg);
         background-position:center;
         background-size:cover;
-        border-radius:16px;
+        background-repeat:no-repeat;
         overflow:hidden;
+        border-image: url('//s3-us-west-2.amazonaws.com/s.cdpn.io/4273/frame.png') 93 92 87 92 stretch stretch; 
+  border-color: #f4be52;
+  border-style:inset;
+  border-width: 60px;
+  background-color: #ffe;
     }
 
     .paintingimg {
         opacity:0;
+        margin-right:-10px;
         width:300px;
         height:400px;
         object-fit:cover;
         transition:0.8s;
         mix-blend-mode: color-burn;
+        transform:scale(1.1);
     }
 
     .painting:hover .paintingimg {
