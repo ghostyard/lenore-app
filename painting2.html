@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Jacquard+24&family=Xanh+Mono:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<style>
+    body {
+        color:#141212;
+        padding:0;
+        margin:0;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        font-size:24px;
+    }
+
+    .painting {
+        width:300px;
+        height:400px;
+        background-image:url(images/wife.jpg);
+        background-position:center;
+        background-size:cover;
+        background-repeat:no-repeat;
+        background-color:#c7c6b7;
+        overflow:hidden;
+        border-image: url('//s3-us-west-2.amazonaws.com/s.cdpn.io/4273/frame.png') 93 92 87 92 stretch stretch; 
+  border-color: #f4be52;
+  border-style:inset;
+  border-width: 60px;
+    }
+
+    .paintingimg {
+        opacity:1;
+        right:-10px;
+        width:320px;
+        height:400px;
+        position: absolute;
+        top: 45px;
+  left: 50%;
+  transform: translateX(-50%);
+        object-fit:cover;
+       
+        padding:15px;
+        mix-blend-mode: color-burn;
+    }
+
+    .paintingimg2 {
+        opacity:0;
+        right:-10px;
+        width:290px;
+        height:370px;
+        position: absolute;
+        top: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+        object-fit:cover;
+        transition:0.8s;
+        transition-delay:99999999s;
+        padding:15px;
+        background-color:#000;
+    }
+
+.paintingimg2:hover {
+    opacity:1;
+     transition:0.8s;
+        transition-delay: 0s;
+}
+</style>
+<body>
+    <div class="painting">
+        <img src="images/wraith.jpg" class="paintingimg">
+        <div class="paintingimg2"></div>
+    </div>
+</body>
+</html>
