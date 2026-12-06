@@ -11,29 +11,44 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Jacquard+24&family=Xanh+Mono:ital@0;1&display=swap" rel="stylesheet">
 </head>
 <style>
+
+    @font-face {
+  font-family: "MorganHand";
+  src:
+    url("fonts/MorganHand.ttf") format("truetype");
+}
     body {
-        color:#777;
-        font-family:'epilogue';
-        font-weight:400;
-        text-transform:uppercase;
-        letter-spacing: calc(0.1em * 2);
+        color:#141212;
         padding:0;
         margin:0;
-    }
-
-    .box {
-        font-size:0.75rem;
         display:flex;
         align-items:center;
         justify-content:center;
-        width:100vw;
-        height:100vh;
+        font-size:24px;
+    }
+
+    .letter {
+        font-family:'morganhand';
+        padding:32px;
+        border-radius:16px;
+        background-color:#c7c6b7;
+        width:470px;
+    }
+
+    u2 {
+        text-decoration: underline double;
+        text-decoration-skip-ink: none;
     }
     
 </style>
 <body>
     <div class="letter">
-        
+        <s>Seasickness?</s> — Can't keep it up after the boat<br>
+        <s>Poor constitution</s> Maybe, but he's a <u>vitalist</u><br>
+        Worst case scenario, he sends me back home.<br>
+        Best case<br></p>
+        Just tell him?<br>
+        <u2>Don't be stupid.</u2>
     </div>
 </body>
 </html>
