@@ -33,18 +33,21 @@
   border-color: #f4be52;
   border-style:inset;
   border-width: 60px;
-  background-color: #141212;
     }
 
     .paintingimg {
         opacity:0;
-        margin-right:-10px;
-        width:300px;
+        right:-10px;
+        width:320px;
         height:400px;
+        position: absolute;
+        top: 45px;
+  left: 50%;
+  transform: translateX(-50%);
         object-fit:cover;
         transition:0.8s;
+        padding:15px;
         mix-blend-mode: color-burn;
-        transform:scale(1.1);
     }
 
     .painting:hover .paintingimg {
