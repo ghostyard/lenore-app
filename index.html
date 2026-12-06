@@ -16,13 +16,14 @@
         font-family:'epilogue';
         font-weight:400;
         text-transform:uppercase;
-        font-size:0.6rem;
         letter-spacing: calc(0.1em * 2);
         padding:0;
         margin:0;
+        font-size:0.9rem;
     }
 
     .box {
+        font-size:0.6rem;
         display:flex;
         align-items:center;
         justify-content:center;
@@ -43,5 +44,5 @@ var tl = gsap.timeline();
 
 tl
 	.from(splitText.chars, {duration: .5, opacity: 0, stagger: .125,  ease: 'power1. In'})
-	.to(splitText.chars, {duration: .25, opacity: 1, stagger: .125,  ease: 'power3. In'}, '+=3');</script>
+	.to(splitText.chars, {duration: .1, opacity: 1, stagger: .125,  ease: 'power3. In'}, '+=3');</script>
 </html>
