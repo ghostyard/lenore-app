@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Jacquard+24&family=Xanh+Mono:ital@0;1&display=swap" rel="stylesheet">
+</head>
+<style>
+
+    body {
+        color:#c7c6b7;
+        font-family:'epilogue';
+        font-weight:400;
+        text-transform:uppercase;
+        letter-spacing: calc(0.1em * 2);
+        padding:0;
+        margin:0;
+    }
+
+    .box {
+        font-size:0.75rem;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        width:100vw;
+        height:100vh;
+        text-align:center;
+    }
+
+    s1 {
+        padding:56px 32px;
+        background: #141212;
+        border-radius:24px;
+    }
+    
+</style>
+<body>
+    <div class="box">
+    <s1>It's like chiseling your soul into a new shape.</p>And it never stops.</s1>
+    </div>
+</body>
+<script>var splitText = new SplitText('s1', {type: 'chars'});
+
+var tl = gsap.timeline();
+
+
+tl
+	.from(splitText.chars, {duration: .5, opacity: 0, stagger: .125,  ease: 'power1. In'})
+	.to(splitText.chars, {duration: .1, opacity: 1, stagger: .125,  ease: 'power3. In'}, '+=3');</script>
+</html>
